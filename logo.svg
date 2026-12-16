@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 120" role="img" aria-label="Hélèny's Coiffure">
+  <path d="M14 104 C 4 84, 24 74, 30 86 C 34 94, 22 98, 20 90" fill="none" stroke="#F06EB4" stroke-width="3" stroke-linecap="round"/>
+  <path d="M236 104 C 246 84, 226 74, 220 86 C 216 94, 228 98, 230 90" fill="none" stroke="#F06EB4" stroke-width="3" stroke-linecap="round"/>
+  <rect x="34" y="12" width="182" height="78" rx="3" fill="#F08A76"/>
+  <text x="125" y="48" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="29" letter-spacing="1.5" fill="#1A1416">HELENY’S</text>
+  <text x="125" y="74" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="19" letter-spacing="3" fill="#1A1416">COIFFURE</text>
+</svg>
